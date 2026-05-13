@@ -1,0 +1,18 @@
+<---Backend-->
+express = backend setup
+upstash = for the middleware for the rate limiting
+
+<--Frontend-->
+react-hot-toast library = For notification system
+react-router = routings in web page
+tailwind css + DaisyUi = for styling
+vite+react = for creating the app
+
+
+// CORS Error
+Cross-Origin-Resource-Sharing
+    - CORS is a browser security Rule
+    - When a website tries to get data from another website like in the begining my frontend and backend acts as two websites. when another website tries to call another browser might block it for ssecurity reasons.
+    - frontend calling an API from a different Domain
+
+    - we need to fix that issue by allowing the domain we need to accept
