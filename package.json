@@ -1,0 +1,22 @@
+{
+  "name": "mern1_notesapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix thinkboard-frontend && npm run build --prefix thinkboard-frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SewOsh/Thinkboard_MERN_NotesApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SewOsh/Thinkboard_MERN_NotesApp/issues"
+  },
+  "homepage": "https://github.com/SewOsh/Thinkboard_MERN_NotesApp#readme"
+}
