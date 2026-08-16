@@ -13,6 +13,7 @@ const rateLimiter = async (req, res, next) => {
         console.error("Error occurred while checking rate limit:", error);
         next(error); // Pass the error to the next middleware
     }
+
 }
 
 export default rateLimiter;

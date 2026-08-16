@@ -40,11 +40,11 @@ app.use(rateLimiter); // Apply rate limiting middleware to all routes
 //we can makeroutes for each resource,import them here,use them as middleware
 app.use("/api/notes",notesRoutes);
 
-if(process.env.NODE_ENV === "production"){
+if(process.env.NODE_ENV === "production") {
   app.use(express.static(path.join(__dirname,"../thinkboard-frontend/dist"))); //come to dist folder
 
-  app.use((req,res)=>{
-      res.sendFile(path.join(__dirname,"../thinkboard-frontend","dist","index.html"));
+  app.use((req, res) => {
+    res.sendFile(path.join(__dirname, "../thinkboard-frontend", "dist", "index.html"));
   });
 }
 
